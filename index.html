@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Service Comparison Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cloud Service Comparison Dashboard</h1>
+        <p>Compare pricing, features, and availability across AWS, GCP, and Azure.</p>
+    </header>
+
+    <main id="comparison-dashboard">
+        <section id="filters">
+            <h2>Filters</h2>
+            <label for="provider-filter">Filter by Provider:</label>
+<select id="provider-filter">
+    <option value="all">All Providers</option>
+    <option value="AWS">AWS</option>
+    <option value="GCP">GCP</option>
+    <option value="Azure">Azure</option>
+</select>
+        </section>
+
+        <section id="comparison-results">
+            <h2>Comparison Results</h2>
+            <p>Comparison data will appear here after fetching from APIs.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cloud Comparison Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

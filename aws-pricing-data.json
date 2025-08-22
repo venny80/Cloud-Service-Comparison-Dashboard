@@ -1,0 +1,18 @@
+[
+  {
+    "service": "EC2",
+    "type": "t2.micro",
+    "region": "us-east-1",
+    "pricePerHour": 0.0116,
+    "provider": "AWS",
+    "unit": "hour"
+  },
+  {
+    "service": "S3",
+    "type": "Standard Storage",
+    "region": "us-east-1",
+    "pricePerUnit": 0.023,
+    "provider": "AWS",
+    "unit": "GB-month"
+  }
+]
